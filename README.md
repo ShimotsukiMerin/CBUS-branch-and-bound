@@ -1,5 +1,5 @@
 # CBUS Branch and Bound
-
+This repo is part of the mini project for the Fundamentals of Optimization (IT3052E) course at Hanoi University of Science and Technology
 ## 1. Main idea
 The CBUS problem requires finding the shortest route for a bus starting at point 0, serving $n$ passengers (picking up at point $i$ and dropping off at point $i + n$) and return back to point 0, with maximum capacity of the bus is $k$.
 
